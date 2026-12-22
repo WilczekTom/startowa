@@ -39,15 +39,19 @@
       width: 100%;
       max-width: 150px;
     }
+    .grid a {
+      position: relative;
+      transition: transform 0.15s ease;
+    }
     .grid img {
       display: block;
       width: 100%;
       aspect-ratio: 150 / 85;
-      border: 1px solid #333;
-      transition: transform 0.15s ease;
+      /* Cień o grubości dokładnie 1px na zewnątrz obrazka – nigdy nie ucina obrazka i nie traci ostrości */
+      box-shadow: 0 0 0 1px #333;
     }
-    .grid a:hover img {
-      outline: 1px solid #333;
+    .grid a:hover {
+      z-index: 2;
       transform: scale(1.03);
     }
     .pair a {
@@ -56,8 +60,8 @@
     .pair img {
       aspect-ratio: 150 / 41;
     }
-    .pair a + a img {
-      margin-top: 1px;
+    .pair a + a {
+      margin-top: 2px;
     }
     hr {
       border: 0;
@@ -86,11 +90,8 @@
     html.mobile-view .pair {
       max-width: none;
     }
-    html.mobile-view .grid img {
-      box-sizing: border-box;
-    }
-    html.mobile-view .grid a:hover img {
-      outline: none;
+    html.mobile-view .grid a:hover {
+      z-index: auto;
       transform: none;
     }
     html.mobile-view .blocks {
