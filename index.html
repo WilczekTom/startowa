@@ -47,17 +47,27 @@
       display: block;
       width: 100%;
       aspect-ratio: 150 / 85;
+      border-radius: 6px;
       box-shadow: 0 0 0 1px #333;
     }
     .grid a:hover {
       z-index: 2;
       transform: scale(1.03);
     }
+    .grid a:hover img {
+      box-shadow: 0 0 0 1px #007bff;
+    }
     .pair a {
       max-width: none;
     }
     .pair img {
-      aspect-ratio: 150 / 41.5;
+      aspect-ratio: 150 / 41;
+    }
+    .pair a:first-child img {
+      border-radius: 6px 6px 0 0;
+    }
+    .pair a:last-child img {
+      border-radius: 0 0 6px 6px;
     }
     .pair a + a {
       margin-top: 2px;
@@ -83,7 +93,7 @@
     html.mobile-view .grid,
     html.mobile-view .blocks .grid {
       grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 3px;
+      gap: 5px;
     }
     html.mobile-view .grid a,
     html.mobile-view .pair {
@@ -93,15 +103,21 @@
       z-index: auto;
       transform: none;
     }
+    html.mobile-view .grid a:hover img {
+      box-shadow: 0 0 0 1px #333;
+    }
     html.mobile-view .blocks {
       grid-template-columns: minmax(0, 1fr);
-      gap: 3px;
+      gap: 5px;
     }
     html.mobile-view .grid {
       padding-top: 6px;
     }
     html.mobile-view .pair img {
       aspect-ratio: 150 / 41;
+    }
+    html.mobile-view .pair a + a {
+      margin-top: 4px;
     }
     html.mobile-view hr {
       margin: 11px 0 7px;
