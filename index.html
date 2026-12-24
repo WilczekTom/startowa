@@ -100,6 +100,9 @@
     html.mobile-view .pair {
       max-width: none;
     }
+    html.mobile-view .grid a.hide-mobile {
+      display: none;
+    }
     html.mobile-view .grid a:hover {
       z-index: auto;
       transform: none;
@@ -142,13 +145,13 @@
 
   <!-- Górny pasek narzędzi -->
   <div class="grid">
-    <a href="https://www.google.pl/maps"><img src="./googlemaps.jpg" alt=""></a>
+    <a class="hide-mobile" href="https://www.google.pl/maps"><img src="./googlemaps.jpg" alt=""></a>
     <a href="http://www.mapa.lodz.pl/"><img src="./log.jpg" alt=""></a>
     <a href="https://app.conceptboard.com/app/home"><img src="./conceptboard.jpg" alt=""></a>
     <a href="https://translate.google.pl/?sl=en&amp;tl=pl&amp;op=translate"><img src="./tlumaczgoogle.jpg" alt=""></a>
-    <a href="https://drive.google.com/drive/u/0/my-drive"><img src="./dysk google.jpg" alt=""></a>
-    <a href="https://mail.google.com/mail/u/0/#inbox"><img src="./Gmail.jpg" alt=""></a>
-    <a href="https://www.bankmillennium.pl/"><img src="./millennium.jpg" alt=""></a>
+    <a class="hide-mobile" href="https://drive.google.com/drive/u/0/my-drive"><img src="./dysk google.jpg" alt=""></a>
+    <a class="hide-mobile" href="https://mail.google.com/mail/u/0/#inbox"><img src="./Gmail.jpg" alt=""></a>
+    <a class="hide-mobile" href="https://www.bankmillennium.pl/"><img src="./millennium.jpg" alt=""></a>
     <div class="pair"><a href="https://www.google.com/"><img src="./g-Google.jpg" alt=""></a><a href="https://www.bing.com/"><img src="./g-Bing.jpg" alt=""></a></div>
   </div>
 
